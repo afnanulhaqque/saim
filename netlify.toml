@@ -1,0 +1,12 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+[build.environment]
+  VITE_SUPABASE_URL = "https://mlctntplvtfjxgartgzw.supabase.co"
+  VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1sY3RudHBsdnRmanhnYXJ0Z3p3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDkyOTk5NTksImV4cCI6MjA2NDg3NTk1OX0.q2YlfYHNmyPxcxH-UhBLFlSBRfyEK1W3c8ro9SlI7qU"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
